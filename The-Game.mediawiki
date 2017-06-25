@@ -1,14 +1,17 @@
-= The Game =
+The Game is a deck-building card game.
 
-= Turn =
-A turn is composed of 5 parts.
+= Basics =
+
+= Turn Progress =
+A player's turn is composed of 6 parts.
 == Spawn Monster ==
 
 == Draw Card ==
-Player draws 1 card from his/her deck.
+# Player draws 1 card from his/her deck.
 
 == Take Actions ==
-Player may use 1 action card.
+# Player may use 1 action card.
+# Move all used card to discard pile.
 
 == Buy Cards ==
 Player may buy 1 card from the supply, using his/her coins.
@@ -24,7 +27,11 @@ The movement of hero has two parts.
 # Monster rolls "battle dices".
 # Player rolls "battle dices".
 
-
+== Collect ==
+If the player's deck is empty, perform "Collect".
+# Shuffle cards in hand, and put them on discard pile.
+# Invoke "Collect" effect of one card at a time, starting from top of the discard pile.
+# Shuffle discard pile to build new deck.
 
 = Cards =
 {| class="wikitable"
