@@ -1,0 +1,19 @@
+= The Game =
+
+= Cards =
+{| class="wikitable"
+|-
+! Name !! Price !! Action !! Collect
+|-
+| Farmer || 1 || + 1 Card || + 2 Coin
+|-
+| Woodcutter || 2 || + 1 Card || + 2 Coin
+|-
+| Miner || 9 || + 1 Card || + 3 Coin
+|- 
+| Farm || 6 || + 3 Card || - 2 Coin
+|-
+| Taxman || 6 || Choose one card from discard pile. Invoke "Collect" of the card. ||  ||
+|-
+| Feats || 7 || + 3 Action || - 2 Coin
+|}
