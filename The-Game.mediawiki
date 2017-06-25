@@ -1,5 +1,31 @@
 = The Game =
 
+= Turn =
+A turn is composed of 5 parts.
+== Spawn Monster ==
+
+== Draw Card ==
+Player draws 1 card from his/her deck.
+
+== Take Actions ==
+Player may use 1 action card.
+
+== Buy Cards ==
+Player may buy 1 card from the supply, using his/her coins.
+
+== Move Hero ==
+The movement of hero has two parts.
+=== Move ===
+# Player rolls "movement dices". 
+# Hero advances until monster encounter.
+# If encountered, proceed to battle phase.
+# Else, turn ends.
+=== Battle ===
+# Monster rolls "battle dices".
+# Player rolls "battle dices".
+
+
+
 = Cards =
 {| class="wikitable"
 |-
